@@ -62,8 +62,8 @@ _Navigate to the witness directory_
 _Download genesis_ 
 **Path specific for Test 5**
 
-     wget https://github.com/cryptonomex/graphene/releases/download/test5/oct-02-testnet-genesis.json.zip
-     unzip oct-02-testnet-genesis.json.zip
+     wget https://github.com/cryptonomex/graphene/releases/download/test6/oct5-genesis.json.zip
+     unzip oct5-genesis.json.zip
 
 _Start a new terminal screen_
 
@@ -72,7 +72,7 @@ _Start a new terminal screen_
 _Run the witness_
 **Current nodes for test 5 (replace for other tests)**
 
-    ./witness_node --rpc-endpoint "127.0.0.1:8090"  --genesis-json oct-02-testnet-genesis.json -d test_net_5 -s  "104.236.51.238:2001"
+    ./witness_node --rpc-endpoint "127.0.0.1:8090"  --genesis-json oct5-genesis.json -d test_net_5 -s  "104.236.51.238:2001"
 
 Note: 
 -d parameter is for the directory you want the witness data to be stored
@@ -80,7 +80,7 @@ Note:
 
 If you have problems, you might need to put the whole path for the genesis
 
-    ./witness_node --rpc-endpoint "127.0.0.1:8090"  --genesis-json ~/graphene/programs/witness-node/oct-02-testnet-genesis.json -d test_net_5 -s "104.236.51.238:2001" 
+    ./witness_node --rpc-endpoint "127.0.0.1:8090"  --genesis-json ~/graphene/programs/witness-node/oct5-genesis.json -d test_net_5 -s "104.236.51.238:2001" 
 
 _Detach from screen_
 
@@ -122,7 +122,7 @@ _Exit your witness_
 
 _Restart with parameters to start block producing (block producing needs your witness id and private keys)_ **Current nodes for test 5 (replace for other tests)**
 
-    ./witness_node --rpc-endpoint "127.0.0.1:8090"  --genesis-json oct-02-testnet-genesis.json -d test_net_5 -s  "104.236.51.238:2001"  --witness-id '"1.6.5156"' --private-key '["GPH6JhL..your.signing.key..bc5mWyCvERV3coy","5K..your.secret..a"]'
+    ./witness_node --rpc-endpoint "127.0.0.1:8090"  --genesis-json oct5-genesis.json -d test_net_5 -s  "104.236.51.238:2001"  --witness-id '"1.6.5156"' --private-key '["GPH6JhL..your.signing.key..bc5mWyCvERV3coy","5K..your.secret..a"]'
 
 _See your witness producing blocks and 
 you can Ctrl A Ctrl D to detach from screen._
