@@ -3,7 +3,7 @@
 ### About
 
 Graphene is the technology behind BitShares, Steem, Peerplay and Muse.
-It was created by [Dan Larimer](/bytemaster) and the [BitShares 2.0](http://docs.bitshares.org/bitshares/papers/) team. You can read more about Graphene here: https://bitshares.org/technology/industrial-performance-and-scalability/
+It was created by [Dan Larimer](/bytemaster) and the [BitShares 2.0](http://docs.bitshares.org/bitshares/papers/) team. You can read more about Graphene here: https://bitshares.org/technology/industrial-performance-and-scalability
 
 ### Build Instructions
 
